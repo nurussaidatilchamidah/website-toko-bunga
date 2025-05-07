@@ -1,0 +1,148 @@
+/* CSS WEBSITE E-COMMERCE */
+
+.content {
+    width: 1000px;
+    margin: 0 auto;
+}
+.content h2 {
+    margin: 0;
+    padding: 25px 0;
+    font-size: 25px;
+    border-bottom: 1px solid #ebebeb;
+    color: #666666;
+}
+.product .create-product {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #b2967d;
+    font-weight: bold;
+    font-size: 14px;
+    color: #FFFFFF;
+    padding: 10px 15px;
+    margin: 15px 0;
+}
+.product .create-product:hover {
+    background-color: #dad2bc;
+}
+.product .pagination {
+    display: flex;
+    justify-content: flex-end;
+}
+.product .pagination a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #a5a7a9;
+    font-weight: bold;
+    color: #FFFFFF;
+    padding: 5px 10px;
+    margin: 15px 0 15px 5px;
+}
+.product .pagination a:hover {
+    background-color: #999b9d;
+}
+.product table {
+    width: 100%;
+    padding-top: 30px;
+    border-collapse: collapse;
+}
+.product table thead {
+    background-color: #ebeef1;
+    border-bottom: 1px solid #d3dae0;
+}
+.product table thead td {
+    padding: 10px;
+    font-weight: bold;
+    color: #767779;
+    font-size: 14px;
+}
+.product table tbody tr {
+    border-bottom: 1px solid #d3dae0;
+}
+.product table tbody tr:nth-child(even) {
+    background-color: #fbfcfc;
+}
+.product table tbody tr:hover {
+    background-color: #8c2f39;
+}
+.product table tbody tr:hover td {
+    color: #FFFFFF;
+}
+.product table tbody tr:hover td:nth-child(1) {
+    color: #FFFFFF;
+}
+.product table tbody tr td {
+    padding: 10px;
+}
+.product table tbody tr td:nth-child(1) {
+    color: #a5a7a9;
+}
+.product table tbody tr td.actions {
+    padding: 8px;
+    text-align: right;
+}
+.product table tbody tr td.actions .edit, .product table tbody tr td.actions .trash {
+    display: inline-flex;
+    text-align: right;
+    text-decoration: none;
+    color: #FFFFFF;
+    padding: 10px 12px;
+}
+.product table tbody tr td.actions .trash {
+    background-color: #b73737;
+}
+.product table tbody tr td.actions .trash:hover {
+    background-color: #a33131;
+}
+.product table tbody tr td.actions .edit {
+    background-color: #37afb7;
+}
+.product table tbody tr td.actions .edit:hover {
+    background-color: #319ca3;
+}
+.update form {
+    padding: 15px 0;
+    display: flex;
+    flex-flow: wrap;
+}
+.update form label {
+    display: inline-flex;
+    width: 400px;
+    padding: 10px 0;
+    margin-right: 25px;
+}
+.update form input {
+    padding: 10px;
+    width: 400px;
+    margin-right: 25px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+}
+.update form input[type="submit"] {
+    display: block;
+    background-color: #38b673;
+    border: 0;
+    font-weight: bold;
+    font-size: 14px;
+    color: #FFFFFF;
+    cursor: pointer;
+    width: 200px;
+  margin-top: 15px;
+}
+.update form input[type="submit"]:hover {
+    background-color: #32a367;
+}
+.delete .yesno {
+    display: flex;
+}
+.delete .yesno a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #38b673;
+    font-weight: bold;
+    color: #FFFFFF;
+    padding: 10px 15px;
+    margin: 15px 10px 15px 0;
+}
+.delete .yesno a:hover {
+    background-color: #32a367;
+}
